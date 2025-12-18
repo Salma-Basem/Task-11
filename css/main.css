@@ -1,0 +1,375 @@
+/* -------------- GLOBAL ---------------- */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+p, h1, h2, h3, h4, h5, h6, a, li, ul, div, section, article, span{
+    font-family: "Poppins", sans-serif;
+}
+
+/* ----------------- HEADER -------------------- */
+header{
+    min-height: 100px;
+}
+
+.logo-header {
+    float: left;
+    margin-top: 38.5px;
+    width:30%;
+}
+nav ul{
+    float: left;
+    margin-top: 42px;
+
+}
+nav ul li{
+    display: inline-block;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    margin-right: 64px;
+}
+nav ul li a {
+    text-decoration: none;
+    color: var(--Color-Black );
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+ul.media-icons {
+    float: right;
+    margin-top: 44px;
+
+}
+ul.media-icons li{
+ display: inline-block;
+ margin-right: 32px;
+}
+.clear-both{
+    clear: both;
+}
+/* --------------- HERO SECTION -------------- */
+#hero-section{
+    background-image: url("../img/scandinavian-interior-mockup-wall-decal-background\ 1.png");
+    background-position: center center;
+    background-size: contain;
+    height: 85vh;
+}
+
+#hero-section .text-group{
+    background-color: var( --Color-white-2);
+    width: 608px;
+    margin-left: auto;
+    margin-top: 80px;
+    padding: 60px 50px;
+}
+#hero-section h6{
+    color:  var( --Font-Color );
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    letter-spacing: 3px;
+
+}
+
+h1{
+    color:  var( --Primary);
+    font-size: 52px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 65px; 
+    width: 450px;
+}
+
+#hero-section p{
+    color:   var( --Font-Color );
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 24px; 
+    margin-top: 14px;
+    margin-bottom: 20px;
+    width: 520px;
+
+}
+#hero-section a{
+    text-decoration: none;
+    padding: 18px 70px;
+    background-color:  var( --Primary);
+    color: var( --Color-White );
+    text-align: center;
+    display: inline-block;
+}
+/* -------------- BROWSE THE RANGE SECTION -------------- */
+#browse{
+    margin-top: 50px;
+}
+#browse h2{
+    color:  var( --Font-Color );
+    text-align: center;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+#browse p{
+    color:   var(  --Font-Color1 );
+    text-align: center;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-bottom: 50px;
+}
+#browse .col-4{
+    float:left;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.item img{
+    max-width: 100%;
+}
+#browse h6{
+    color:   var( --Font-Color );
+    text-align: center;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+/* ---------------- OUR PRODUCTS SECTION ----------------- */
+#our-products{
+    margin-top: 50px;
+}
+#our-products img{
+    position: relative;
+    display: block;
+}
+.product-container {
+    position: relative;
+
+}
+
+.discount-parent {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    z-index: 1;
+}
+
+.discount {
+    background-color: var(--Color-discount);
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 50px; 
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    z-index: 1;
+}
+
+#our-products h2{
+    color:   var( --Color-Gray-1 );
+    text-align: center;
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 120%; 
+    margin-bottom: 20px;
+}
+#our-products .col-3{
+    float:left;
+    margin-bottom: 20px;
+
+}
+#our-products .text-group{
+    background-color: rgb(244, 245, 247);
+    padding: 10px 12px;
+}
+#our-products .text-group h6{
+    color:   var( --Color-Gray-1 );
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 120%; 
+}
+#our-products .text-group p{
+    color:  var(--Color-Gray-3);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 150%; 
+}
+span.price-after{
+    color:  var(--Color-Gray-1);
+    font-size: 17px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 150%; 
+}
+span.price-before{
+    color:  var(--Color-Gray-4);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 150%; /* 24px */
+    text-decoration-line: line-through;
+}
+#our-products a{
+    color: var(--Color-orange);
+    border: 1px solid var(--Color-orange);
+    text-decoration: none;
+    padding: 15px 50px;
+    font-weight: 600;
+    font-size: 16px;
+    margin-bottom: 60px;
+    transform: translateX(252%);
+    display: inline-block;
+    margin-top: 30px;
+    text-align: center;
+    
+}
+
+/*  --------------- INSPIRATION SECTION -----------*/
+#inspiration {
+    margin-top: 90px;
+    background-color:#fcf8f3;
+    padding: 40px;
+}
+#inspiration h2{
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 150%;
+    color:var(--Color-Gray-6);
+}
+
+#inspiration p{
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+    color:var(--Color-Gray-2);
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+#inspiration .text-group,#inspiration .col-3{
+
+    width: 33.333%;
+    float: left;
+    padding-right: 20px;
+}
+
+#inspiration button{
+    background-color: var(--Primary);
+    border: none;
+    padding: 13px 18px;
+    color: var( --Color-White );
+    margin-top: 20px;
+}
+
+#inspiration .text-group{
+    transform: translateY(50%);
+}
+
+/* ------------------- FOOTER ------------------- */
+footer{
+    margin-top: 50px;
+}
+
+footer .text-group{
+    width: 30%;
+    float: left;
+    padding-right: 20px;
+}
+footer h2{
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 100%;
+
+}
+footer p {
+    font-weight: 400;
+    font-size: 16px;
+    color: var(--color-Gray-5);
+    margin-top: 20px;
+    line-height: 21px;
+
+}
+footer .col-8{
+    float: left;
+    padding-right: 30px;
+}
+footer .col-4{
+    float: left;
+}
+footer h4{
+    font-weight: 500;
+    font-size: 16px;
+    color: var( --Color-Gray-5);
+    margin-bottom: 20px;
+
+}
+footer ul{
+    list-style-type: none;
+}
+footer a {
+    text-decoration: none;
+    font-weight: 500;
+    line-height: 40px;
+    color: var(--Color-Black)
+}
+
+footer input {
+    border:none;
+    border-bottom: 1px solid var(--Color-Black);
+    background-color: transparent;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 30px;
+    display: inline-block;
+
+}
+
+.email-input{
+    display: inline-block;
+}
+footer button {
+    border:none;
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--Color-Black);
+    line-height: 30px;
+    border-bottom: 1px solid var(--Color-Black);
+    background-color: transparent;
+    display: inline-block;
+
+}
+
+footer .container{
+    max-width: 1400px;
+}
+footer .row{
+    border-bottom: 1px solid var(--Color-Gray-4);
+}
+footer p{
+    text-align: center;
+    margin-top: 20px;
+}
+@media (max-width:700px) {
+
+    .d-m-none{
+        display:none;
+    }
+
+    .col-m-12{width: 100%;}
+
+    .col-m-6{width: 50%;}
+    
+}
